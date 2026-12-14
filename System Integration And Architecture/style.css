@@ -1,0 +1,120 @@
+/* Colors used across the page */
+:root {
+  --navy: #17365d;
+  --background: #eef2f7;
+  --border: #b8c4d4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--background);
+  color: #1d2430;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 16px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+h2,
+legend {
+  color: var(--navy);
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* Two columns on desktop: form on the left, record on the right */
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 20px;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.panel {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 20px;
+}
+
+fieldset {
+  border: none;
+  margin: 0 0 12px;
+  padding: 0;
+}
+
+label {
+  display: block;
+  margin: 10px 0 4px;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  padding: 9px;
+  font: inherit;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+button {
+  background: var(--navy);
+  color: white;
+  cursor: pointer;
+}
+
+.error {
+  color: #b3261e;
+}
+
+dt {
+  font-size: 0.85rem;
+  color: #5b6678;
+}
+
+dd {
+  margin: 0 0 10px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* Status colors */
+.enrolled,
+.pending {
+  padding: 2px 12px;
+  border-radius: 12px;
+}
+
+.enrolled {
+  background: #d7f0dc;
+  color: #14602a;
+}
+
+.pending {
+  background: #fdeec2;
+  color: #7a5200;
+}
+
+/* One column on small screens */
+@media (max-width: 700px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
